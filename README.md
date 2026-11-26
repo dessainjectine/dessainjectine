@@ -1,5 +1,7 @@
 <div align="center">
-  
+
+  ![Visitors](https://api.visitorbadge.io/api/visitors?path=dessainjectine&label=diodessa&labelColor=%23132136&countColor=%23132136&style=plastic)
+
 LET'S DELVE DEEPER INTO RAINBOW PHILOSOPHY.  
 ![](https://file.garden/auE4_ekMep628T5u/HXriT4VWYAAL89w_1_34_50.png)
 ![](https://file.garden/auE4_ekMep628T5u/image_2026-11-26_072605326_50.png)
