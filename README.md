@@ -7,5 +7,6 @@ apparently pt isnt a safe space for me either anymore !
 this guy genuinely abused me for almost TWO years straight  
 pls keep in mind if he has  lamptrix as a social linked then  
 pls do not even try and talk to him or anything thanks  
+he is genuine scum and mentally ruined me !!!!!  
 ![](https://file.garden/auE4_ekMep628T5u/Screenshot%202026-11-26%20at%207.33.23%E2%80%AFAM.png)
 <div align="center">
